@@ -6,17 +6,18 @@ After card is detected, RGB values of the actual card are extracted and then a m
 
 The main function is "run_color_correction.py", which has a number of mandatory and optional inputs as follows:
 
-   Mandatory inputs:
-       - a folder containing images 
-       - a card template 
-       - an output folder
-   Optional inputs for:
-       - handling vertical color cards
-       - specifying number of cores
-       - specifying rotation range
-       - specifying scale range
-       - enabling fast mode by giving card coordinates
-       - modifying output file name
-       - writing logs
+Mandatory inputs:
+* a folder containing images 
+* a card template 
+* an output folder
+
+Optional inputs for:
+* handling vertical color cards
+* specifying number of cores
+* specifying rotation range
+* specifying scale range
+* enabling fast mode by giving card coordinates
+* modifying output file name
+* writing logs
 
 These inputs and options are passed via the command-line interface and are well described in the examples provided in "test_scenarios.txt"
